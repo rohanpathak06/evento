@@ -56,6 +56,12 @@ export default function BookingPage() {
             status: 'confirmed',
         };
         sessionStorage.setItem('evento_last_booking', JSON.stringify(booking));
+        
+        // Add to session bookings array
+        const existingSessionBookings = JSON.parse(sessionStorage.getItem('evento_session_bookings') || '[]');
+        existingSessionBookings.unshift(booking);
+        sessionStorage.setItem('evento_session_bookings', JSON.stringify(existingSessionBookings));
+
         navigate(`/order-confirmed/${confirmationId}`);
     };
 

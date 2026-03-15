@@ -78,13 +78,15 @@ export default function BuyerDashboard() {
 
 function BookingsTab() {
     const statusColor = { confirmed: 'var(--success)', pending: 'var(--warning)', cancelled: 'var(--error)' };
+    const sessionBookings = JSON.parse(sessionStorage.getItem('evento_session_bookings') || '[]');
+    const allBookings = [...sessionBookings, ...DEMO_BOOKINGS];
 
     return (
         <div>
             <h2 className="heading-2" style={{ marginBottom: 24 }}>My Bookings</h2>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-                {DEMO_BOOKINGS.map(bkg => (
+                {allBookings.map(bkg => (
                     <div key={bkg.id} className="card" style={{ padding: 24, display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 16 }}>
                         <div style={{ flex: 1, minWidth: 200 }}>
                             <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>

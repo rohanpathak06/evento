@@ -138,7 +138,7 @@ export const SERVICES = [
         description: 'Professional event lighting design and installation. LED walls, intelligent moving heads, uplighting, fairy lights, and custom gobo projections.',
         images: [
             IMG_BASE + '1492684223066-81342ee5ff30?w=800&h=450&fit=crop',
-            IMG_BASE + '1516450360452-9258136e4d93?w=800&h=450&fit=crop',
+            IMG_BASE + '1514320291840-2e0a9bf2a9ae?w=800&h=450&fit=crop',
             IMG_BASE + '1470229722913-7c0e2dbbafd3?w=800&h=450&fit=crop',
             IMG_BASE + '1504509546545-e000b4a62425?w=800&h=450&fit=crop',
         ],
@@ -239,7 +239,7 @@ export const SERVICES = [
         images: [
             'https://images.unsplash.com/photo-1563841930606-67e2bce48b78?w=800&h=450&fit=crop',
             'https://images.unsplash.com/photo-1504509546545-e000b4a62425?w=800&h=450&fit=crop',
-            'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&h=450&fit=crop',
+            'https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&h=450&fit=crop',
             'https://images.unsplash.com/photo-1545128485-c400e7702796?w=800&h=450&fit=crop',
         ],
         packages: [
@@ -263,9 +263,9 @@ export const SERVICES = [
         description: 'Artisanal floral design for weddings and events. From classic rose arrangements to modern tropical installations. Fresh flowers sourced daily.',
         images: [
             IMG_BASE + '1487530811176-3780de880c2d?w=800&h=450&fit=crop',
-            IMG_BASE + '1561128290-005859ced754?w=800&h=450&fit=crop',
+            IMG_BASE + '1511795409834-ef04bbd61622?w=800&h=450&fit=crop',
             IMG_BASE + '1507290439931-a861b5a38200?w=800&h=450&fit=crop',
-            IMG_BASE + '1523694576729-dc99f1e76897?w=800&h=450&fit=crop',
+            IMG_BASE + '1464699908537-0954e50791ee?w=800&h=450&fit=crop',
         ],
         packages: [
             { id: 'pkg-1', name: 'Bloom Box', price: 15000, description: 'Bridal bouquet + 5 table centerpieces + boutonnieres' },
@@ -340,7 +340,7 @@ export const SERVICES = [
             IMG_BASE + '1540575467063-178a50c2df87?w=800&h=450&fit=crop',
             IMG_BASE + '1505373877841-8d25f7d46678?w=800&h=450&fit=crop',
             IMG_BASE + '1475721027785-f74eccf877e2?w=800&h=450&fit=crop',
-            IMG_BASE + '1523580494863-6ead3f867d57?w=800&h=450&fit=crop',
+            IMG_BASE + '1464366400600-7168b8af9bc3?w=800&h=450&fit=crop',
         ],
         packages: [
             { id: 'pkg-1', name: 'Meeting Pro', price: 200000, description: 'Up to 100 pax, AV setup, F&B, branding, event manager' },
